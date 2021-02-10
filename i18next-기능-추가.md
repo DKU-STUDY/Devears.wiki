@@ -1,1 +1,2 @@
 - [공식문서](https://react.i18next.com/getting-started)
+- 작업 브랜치는 `feature/i18next` 이며, develop 으로 merge 후 삭제 됩니다. 
