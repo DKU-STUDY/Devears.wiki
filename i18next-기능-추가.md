@@ -1,3 +1,3 @@
 - [공식문서](https://react.i18next.com/getting-started)
-- [I18next](https://eyabc.github.io/TIL/development/react/etc/locale.html#%EA%B5%AD%EC%A0%9C%ED%99%94-i18n-i18next-internationalization) 에 대한 설명 
+- [I18next](https://eyabc.github.io/TIL/development/react/etc/locale.html) 에 대한 설명 
 - 작업 브랜치는 `feature/i18next` 이며, develop 으로 merge 후 삭제 됩니다. 
